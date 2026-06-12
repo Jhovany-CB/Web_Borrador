@@ -1,0 +1,92 @@
+p{
+    color: rgb(233, 196, 196);
+    background-color: rgb(25, 87, 219);
+    width: auto;
+    font-family: Verdana;
+}
+h5{
+    color: rgb(228, 36, 170);
+}
+.foot{
+    color: aqua;
+    background-color: aquamarine;
+    width: auto;
+}
+
+.parrafo_impar{
+    background-color: bisque;
+    color: brown;
+}
+
+.parrafo_par{
+    background-color: rgb(199, 19, 169);
+}
+
+#titulo{
+    background-color: aquamarine;
+}
+.parrafo_1{
+    background-color: brown;
+   
+    /* backgroun-image::: indicar el url de la imagen:  */
+
+
+
+    color: rgb(210, 128, 212);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 1em;
+    /* aqui estea linea se usa para generico para todos */
+    text-align: justify;
+    line-height: 20px; 
+/* interlineado */
+    text-decoration: underline;
+    text-transform: capitalize;
+    vertical-align: bottom;
+    /* revisar este vertical - */
+    text-indent: 90px;
+
+
+
+    width: 35%;
+    height: auto;
+    margin-bottom: 20px;
+    margin-left: 300px;
+    /* izquierdo */
+    margin-top: 25px;
+    /*margin: 100px;*/
+    /* margin es general */
+    padding: 10px;
+    /* padding-bottom: 20px; */
+    /* pading borde interior */
+
+    /* border-top-width: 50px;
+    border-top-color: aqua;
+    border-top-style: solid; */
+
+    border-width: 50px;
+    border-top-color: aqua;
+    border-top-style: solid;
+    
+    border-left-color: rgb(106, 201, 29);
+    border-left-style:dotted;
+
+    background-image: url("../img/incos.png");
+    background-repeat:repeat-x;
+    background-attachment: scroll;
+
+}
+
+.parrafo_2{
+    background-color: rgb(51, 192, 22);
+    color: rgb(216, 238, 238);
+    width: 70%;
+    height: auto;
+}
+.parrafo_3{
+    background-color: rgb(230, 117, 230);
+    color: rgb(24, 26, 26);
+    width: 100%;
+    height: auto;
+}
